@@ -1,0 +1,2524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ZARIAH STUDIO — Luxury ladies' handbags. Carry Confidence Beautifully. Premium genuine leather & vegan leather collections. Free COD delivery across Bangladesh.">
+<meta name="keywords" content="zariah studio, luxury handbag bangladesh, premium ladies bag, genuine leather handbag, vegan leather bag, zariah noir, handbag dhaka, chittagong handbag">
+<meta property="og:title" content="ZARIAH STUDIO — Carry Confidence Beautifully">
+<meta property="og:description" content="Luxury handbags crafted for women who carry elegance in everything they do. Free COD Nationwide.">
+<meta property="og:image" content="Images/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#080F0A">
+<title>ZARIAH STUDIO — Carry Confidence Beautifully</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   ZARIAH STUDIO — ELEVATED DESIGN SYSTEM
+   ============================================================ */
+:root {
+  --forest:      #060D08;
+  --forest-mid:  #0B1710;
+  --forest-lit:  #111E15;
+  --forest-card: #0D1A11;
+  --forest-deep: #040A05;
+  --forest-glow: #182E1F;
+
+  --gold:        #C4975A;
+  --gold-lt:     #DDB87A;
+  --gold-pale:   #EDD8AA;
+  --gold-dim:    #7A6035;
+  --gold-glow:   rgba(196,151,90,0.12);
+  --gold-glow-lg:rgba(196,151,90,0.06);
+
+  --cream:       #F5EDD8;
+  --cream-dim:   #C8BBAA;
+  --cream-muted: #8A7D6A;
+  --white:       #FAFAF8;
+  --text-dim:    #6A7C6E;
+  --text-mid:    #9AABA0;
+
+  --border:      rgba(196,151,90,0.12);
+  --border-lt:   rgba(196,151,90,0.28);
+  --border-glow: rgba(196,151,90,0.48);
+
+  --serif:  'Cormorant Upright', 'Georgia', serif;
+  --serif2: 'Cormorant Garamond', serif;
+  --serif3: 'EB Garamond', serif;
+  --sans:   'Jost', sans-serif;
+
+  --ease-lux:  cubic-bezier(0.25, 0.1, 0.1, 1);
+  --ease-silk: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-exp:  cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  background: var(--forest);
+  color: var(--white);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Grain overlay */
+body::after {
+  content: '';
+  position: fixed; inset: 0; z-index: 9999;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.022;
+}
+
+::-webkit-scrollbar { width: 2px; }
+::-webkit-scrollbar-track { background: var(--forest); }
+::-webkit-scrollbar-thumb { background: var(--gold-dim); }
+
+/* ── UTILITY ─────────────────────────────────── */
+.container { max-width: 1340px; margin: 0 auto; padding: 0 32px; }
+.u-section  { padding: 120px 0; }
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.48em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  color: var(--cream);
+}
+.section-title em { font-style: italic; color: var(--gold-lt); }
+
+.gold-rule {
+  display: block; width: 48px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 0 auto;
+}
+.gold-rule--left { margin-left: 0; }
+
+/* Reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 1s var(--ease-exp), transform 1s var(--ease-exp);
+}
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-d1 { transition-delay: 0.1s; }
+.reveal-d2 { transition-delay: 0.2s; }
+.reveal-d3 { transition-delay: 0.3s; }
+.reveal-d4 { transition-delay: 0.4s; }
+.reveal-d5 { transition-delay: 0.5s; }
+.reveal-scale {
+  opacity: 0; transform: scale(0.96);
+  transition: opacity 0.9s var(--ease-exp), transform 0.9s var(--ease-exp);
+}
+.reveal-scale.visible { opacity: 1; transform: none; }
+
+@media (max-width: 768px) {
+  .u-section { padding: 80px 0; }
+  .container { padding: 0 20px; }
+}
+
+/* ── NAVBAR ─────────────────────────────────── */
+#navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 26px 0;
+  transition: background 0.6s var(--ease-lux), padding 0.4s var(--ease-lux);
+}
+#navbar.scrolled {
+  background: rgba(6,13,8,0.96);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+.nav-wrap { display: flex; align-items: center; justify-content: space-between; }
+
+.nav-logo { text-decoration: none; display: flex; flex-direction: column; line-height: 1; gap: 3px; }
+.nav-logo .wordmark {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  color: var(--cream);
+  transition: color 0.3s;
+}
+.nav-logo .sub-tag {
+  font-family: var(--sans);
+  font-size: 0.52rem;
+  font-weight: 400;
+  letter-spacing: 0.58em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.nav-logo:hover .wordmark { color: var(--gold-lt); }
+
+.nav-links { display: flex; align-items: center; gap: 48px; list-style: none; }
+.nav-links a {
+  font-family: var(--sans);
+  font-size: 0.67rem;
+  font-weight: 400;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--cream-dim);
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute; bottom: -4px; left: 0; right: 0;
+  height: 1px; background: var(--gold);
+  transform: scaleX(0); transform-origin: right;
+  transition: transform 0.4s var(--ease-lux);
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+.nav-fb {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 10px 24px;
+  border: 1px solid var(--border-lt);
+  font-family: var(--sans);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cream);
+  text-decoration: none;
+  transition: background 0.35s, border-color 0.35s, color 0.35s;
+}
+.nav-fb:hover { background: var(--gold); border-color: var(--gold); color: var(--forest); }
+
+.hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; border: none; background: none; padding: 5px;
+}
+.hamburger span {
+  display: block; width: 24px; height: 1px; background: var(--cream);
+  transition: transform 0.4s var(--ease-lux), opacity 0.3s;
+}
+.hamburger.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+.mobile-nav {
+  position: fixed; inset: 0; z-index: 999;
+  background: rgba(6,13,8,0.98);
+  backdrop-filter: blur(30px);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.4s var(--ease-lux);
+}
+.mobile-nav.open { opacity: 1; pointer-events: all; }
+.mobile-nav a {
+  font-family: var(--serif);
+  font-size: 2.4rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--cream);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.mobile-nav a:hover { color: var(--gold); }
+.mobile-nav .mobile-fb {
+  margin-top: 18px;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  padding: 13px 36px;
+  border: 1px solid var(--border-lt);
+  color: var(--gold);
+}
+
+@media (max-width: 960px) {
+  .nav-links { display: none; }
+  .nav-fb { display: none; }
+  .hamburger { display: flex; }
+}
+
+/* ── HERO ─────────────────────────────────────── */
+#hero {
+  position: relative;
+  height: 100svh;
+  min-height: 640px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+  background: var(--forest-lit);
+}
+
+.hero-panel {
+  position: relative;
+  overflow: hidden;
+  background: var(--forest-lit);
+  grid-column: 1 / -1;
+}
+
+.hero-panel .hero-photo {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 12s ease;
+  transform: scale(1.06);
+}
+#hero:hover .hero-panel .hero-photo { transform: scale(1.01); }
+
+.hero-panel--right { display: none; }
+.hero-panel--left { grid-column: 1 / -1; }
+.hero-panel--left .hero-photo {
+  object-position: center;
+}
+
+/* Cinematic gradient layers */
+.hero-veil {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(135deg, rgba(6,13,8,0.68) 0%, rgba(6,13,8,0.48) 30%, rgba(6,13,8,0.32) 60%, rgba(6,13,8,0.28) 100%),
+    linear-gradient(to top, rgba(6,13,8,0.82) 0%, rgba(6,13,8,0.4) 35%, rgba(6,13,8,0.08) 100%);
+  z-index: 2;
+}
+.hero-panel--right .hero-veil {
+  display: none;
+}
+
+/* Full-bleed overlay for content */
+.hero-stage {
+  position: absolute; inset: 0; z-index: 10;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 80px;
+}
+.hero-content {
+  padding: 0 32px 0 32px;
+  max-width: 660px;
+  width: 100%;
+}
+
+/* Decorative vertical line */
+.hero-content::before {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, var(--gold));
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fadeIn 1s 0.6s forwards;
+}
+
+.hero-eyebrow {
+  font-family: var(--sans);
+  font-size: 9px; font-weight: 400;
+  letter-spacing: 0.52em; text-transform: uppercase;
+  color: var(--gold);
+  display: block; margin-bottom: 20px;
+  opacity: 0; animation: fadeUp 1s var(--ease-exp) 0.8s forwards;
+}
+.hero-title {
+  font-family: var(--serif);
+  font-size: clamp(3.2rem, 7vw, 6.8rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  color: var(--cream);
+  opacity: 0; animation: fadeUp 1.1s var(--ease-exp) 1s forwards;
+  margin-bottom: 28px;
+}
+.hero-title em { font-style: italic; color: var(--gold-lt); display: block; }
+
+.hero-sub {
+  font-family: var(--serif2);
+  font-size: clamp(0.95rem, 1.8vw, 1.2rem);
+  font-weight: 300; font-style: italic;
+  color: var(--cream-dim);
+  max-width: 460px;
+  line-height: 1.8;
+  opacity: 0; animation: fadeUp 1s var(--ease-exp) 1.2s forwards;
+  margin-bottom: 40px;
+}
+
+.hero-ctas {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  opacity: 0; animation: fadeUp 1s var(--ease-exp) 1.35s forwards;
+}
+
+/* Hero bottom info bar */
+.hero-infobar {
+  position: absolute;
+  bottom: 0; left: 0; right: 0; z-index: 11;
+  display: flex; align-items: center;
+  padding: 18px 32px;
+  background: linear-gradient(to right, rgba(6,13,8,0.9) 0%, rgba(6,13,8,0.5) 100%);
+  border-top: 1px solid var(--border);
+  gap: 48px;
+  opacity: 0; animation: fadeIn 1s 1.6s forwards;
+}
+.hero-infobar-item {
+  display: flex; align-items: center; gap: 10px;
+  flex-shrink: 0;
+}
+.hero-infobar-item svg {
+  width: 16px; height: 16px; color: var(--gold); flex-shrink: 0;
+}
+.hero-infobar-item span {
+  font-family: var(--sans);
+  font-size: 0.65rem; font-weight: 400;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--cream-dim);
+}
+.hero-infobar-item strong { color: var(--cream); font-weight: 500; }
+
+/* Scroll indicator */
+.hero-scroll {
+  position: absolute; right: 36px; top: 50%;
+  transform: translateY(-50%); z-index: 12;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  opacity: 0; animation: fadeIn 1s 2s forwards;
+}
+.hero-scroll span {
+  font-size: 7.5px; letter-spacing: 0.4em; text-transform: uppercase;
+  color: var(--text-dim); writing-mode: vertical-rl;
+}
+.scroll-line {
+  width: 1px; height: 60px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: scrollPulse 2.4s ease-in-out infinite;
+}
+@keyframes scrollPulse {
+  0%,100% { opacity: 0.25; transform: scaleY(0.85); }
+  50%      { opacity: 1;   transform: scaleY(1); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; } to { opacity: 1; }
+}
+
+@media (max-width: 900px) {
+  #hero { grid-template-columns: 1fr; }
+  .hero-panel--right { display: none; }
+  .hero-panel { height: 100svh; }
+  .hero-veil {
+    background:
+      linear-gradient(135deg, rgba(6,13,8,0.72) 0%, rgba(6,13,8,0.52) 40%, rgba(6,13,8,0.35) 70%, rgba(6,13,8,0.3) 100%),
+      linear-gradient(to top, rgba(6,13,8,0.88) 0%, rgba(6,13,8,0.45) 40%, rgba(6,13,8,0.12) 100%);
+  }
+  .hero-title { font-size: clamp(2.8rem, 10vw, 4.2rem); }
+  .hero-infobar { display: none; }
+  .hero-scroll { display: none; }
+  .hero-content { padding: 0 20px; max-width: 100%; }
+  .hero-stage { padding-bottom: 64px; }
+}
+
+/* ── BUTTONS ─────────────────────────────────── */
+.btn-gold {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 15px 40px;
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  font-family: var(--sans);
+  font-size: 0.68rem; font-weight: 500;
+  letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--forest);
+  text-decoration: none; cursor: pointer;
+  position: relative; overflow: hidden;
+  transition: color 0.4s var(--ease-lux);
+}
+.btn-gold::before {
+  content: ''; position: absolute; inset: 0;
+  background: var(--gold-lt);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.4s var(--ease-lux);
+  z-index: 0;
+}
+.btn-gold span { position: relative; z-index: 1; }
+.btn-gold svg { position: relative; z-index: 1; transition: transform 0.3s; }
+.btn-gold:hover::before { transform: scaleX(1); }
+.btn-gold:hover svg { transform: translateX(4px); }
+
+.btn-ghost {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 15px 40px;
+  background: transparent;
+  border: 1px solid rgba(196,151,90,0.4);
+  font-family: var(--sans);
+  font-size: 0.68rem; font-weight: 400;
+  letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--cream);
+  text-decoration: none; cursor: pointer;
+  transition: background 0.35s, border-color 0.35s, color 0.35s;
+}
+.btn-ghost:hover { background: rgba(196,151,90,0.08); border-color: var(--gold); color: var(--gold); }
+
+/* ── TRUST MARQUEE ───────────────────────────── */
+#trust {
+  background: var(--forest-mid);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.trust-scroll-wrap { display: flex; width: 100%; overflow: hidden; }
+.trust-items {
+  display: flex; flex-shrink: 0;
+  min-width: 100%;
+  animation: trustScroll 32s linear infinite;
+}
+.trust-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 16px 40px;
+  border-right: 1px solid var(--border);
+  white-space: nowrap; flex-shrink: 0;
+}
+.trust-icon { color: var(--gold); width: 16px; height: 16px; flex-shrink: 0; }
+.trust-item span {
+  font-family: var(--sans);
+  font-size: 0.68rem; font-weight: 400;
+  letter-spacing: 0.24em; text-transform: uppercase;
+  color: var(--cream-dim);
+}
+.trust-item strong { color: var(--cream); font-weight: 500; }
+@keyframes trustScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ── FEATURED NOIR ───────────────────────────── */
+#featured-noir {
+  position: relative;
+  background: var(--forest);
+  overflow: hidden;
+  padding: 130px 0;
+}
+#featured-noir::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--gold) 50%, transparent 100%);
+}
+#featured-noir::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--gold) 50%, transparent 100%);
+}
+
+.noir-ambient {
+  position: absolute; top: -10%; right: -8%;
+  width: 700px; height: 700px;
+  background: radial-gradient(ellipse, rgba(196,151,90,0.05) 0%, transparent 68%);
+  pointer-events: none;
+}
+.noir-ambient-left {
+  position: absolute; bottom: 0; left: -10%;
+  width: 500px; height: 500px;
+  background: radial-gradient(ellipse, rgba(196,151,90,0.03) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.featured-eyebrow-wrap {
+  display: flex; align-items: center; gap: 18px;
+  margin-bottom: 56px;
+}
+.featured-eyebrow-wrap .line {
+  flex: 1; height: 1px;
+  background: linear-gradient(to right, transparent, var(--border-lt));
+}
+.featured-eyebrow-wrap .line-r {
+  background: linear-gradient(to left, transparent, var(--border-lt));
+}
+.featured-eyebrow-wrap span {
+  font-family: var(--sans);
+  font-size: 9px; font-weight: 500;
+  letter-spacing: 0.48em; text-transform: uppercase;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.noir-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 90px; align-items: center;
+}
+
+.noir-heading {
+  font-family: var(--serif);
+  font-size: clamp(3.2rem, 6vw, 5.4rem);
+  font-weight: 400; line-height: 0.97;
+  color: var(--cream); margin-bottom: 10px;
+}
+.noir-heading em { font-style: italic; color: var(--gold-lt); }
+.noir-subheading {
+  font-family: var(--serif2);
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+  font-weight: 300; font-style: italic;
+  color: var(--gold-pale); margin-bottom: 28px;
+}
+.noir-description {
+  font-family: var(--serif2);
+  font-size: 1.06rem; font-weight: 300;
+  color: var(--cream-dim); line-height: 1.9;
+  max-width: 480px; margin-bottom: 36px;
+}
+.noir-features {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin-bottom: 44px;
+}
+.noir-tag {
+  font-family: var(--sans);
+  font-size: 0.6rem; font-weight: 500;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid var(--border-lt);
+  padding: 7px 16px;
+  transition: background 0.3s, color 0.3s;
+}
+.noir-tag:hover { background: var(--gold-glow); }
+.noir-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+
+/* Featured product cards */
+.noir-products {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+}
+.noir-product-card {
+  background: var(--forest-card);
+  border: 1px solid var(--border);
+  position: relative; overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.45s, transform 0.55s var(--ease-lux), box-shadow 0.55s;
+}
+.noir-product-card:hover {
+  border-color: rgba(196,151,90,0.32);
+  transform: translateY(-9px);
+  box-shadow: 0 32px 72px rgba(0,0,0,0.55), 0 0 0 1px rgba(196,151,90,0.06);
+}
+.noir-product-card:first-child { grid-row: span 2; }
+
+.noir-card-img { overflow: hidden; position: relative; background: var(--forest-lit); }
+.noir-product-card:first-child .noir-card-img { aspect-ratio: 3/4; }
+.noir-product-card:not(:first-child) .noir-card-img { aspect-ratio: 4/3; }
+.noir-card-img img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform 1s var(--ease-lux);
+}
+.noir-product-card:hover .noir-card-img img { transform: scale(1.07); }
+
+.noir-card-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(6,13,8,0.92) 0%, rgba(6,13,8,0.2) 50%, transparent 100%);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 22px;
+}
+.noir-card-badge {
+  position: absolute; top: 14px; left: 14px;
+  font-family: var(--sans); font-size: 8px; font-weight: 600;
+  letter-spacing: 0.24em; text-transform: uppercase;
+  color: var(--forest); background: var(--gold);
+  padding: 5px 13px; z-index: 2;
+}
+.noir-card-name {
+  font-family: var(--serif);
+  font-size: 1.1rem; font-weight: 400;
+  color: var(--cream); margin-bottom: 8px; line-height: 1.2;
+}
+.noir-card-pricing { display: flex; align-items: center; gap: 10px; }
+.noir-card-price {
+  font-family: var(--serif);
+  font-size: 1.18rem; font-weight: 500; color: var(--gold);
+}
+.noir-card-was {
+  font-family: var(--sans);
+  font-size: 0.7rem; color: var(--text-dim); text-decoration: line-through;
+}
+.noir-card-btn {
+  margin-top: 12px;
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.62rem; font-weight: 500;
+  letter-spacing: 0.24em; text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid rgba(196,151,90,0.38);
+  padding: 9px 20px;
+  background: transparent; cursor: pointer;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+.noir-card-btn:hover { background: var(--gold); color: var(--forest); border-color: var(--gold); }
+
+@media (max-width: 1000px) {
+  .noir-layout { grid-template-columns: 1fr; gap: 56px; }
+  .noir-product-card:first-child { grid-row: span 1; }
+}
+@media (max-width: 560px) {
+  .noir-products { grid-template-columns: 1fr; }
+}
+
+/* ── COLLECTION SECTIONS ─────────────────────── */
+.collection-section { padding: 120px 0; position: relative; }
+.collection-section:nth-child(even) { background: var(--forest-mid); }
+.collection-section:nth-child(odd)  { background: var(--forest); }
+
+/* Collection divider line */
+.collection-section::before {
+  content: '';
+  position: absolute; top: 0; left: 5%; right: 5%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-lt), transparent);
+}
+
+.col-header { margin-bottom: 64px; }
+.col-header-top {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  flex-wrap: wrap; gap: 24px; margin-bottom: 20px;
+}
+.col-tier-badge {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 8px; font-weight: 600;
+  letter-spacing: 0.44em; text-transform: uppercase;
+  color: var(--forest); background: var(--gold);
+  padding: 5px 15px; margin-bottom: 16px;
+}
+.col-title {
+  font-family: var(--serif);
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  font-weight: 400; line-height: 1.0;
+  color: var(--cream);
+}
+.col-title em { font-style: italic; color: var(--gold-lt); }
+.col-subtitle {
+  font-family: var(--serif2);
+  font-size: 1rem; font-style: italic;
+  color: var(--text-dim); margin-top: 12px;
+}
+.col-material-tag {
+  font-family: var(--sans);
+  font-size: 0.62rem; font-weight: 400;
+  letter-spacing: 0.32em; text-transform: uppercase;
+  color: var(--gold); margin-top: 16px;
+  display: flex; align-items: center; gap: 10px;
+}
+.col-material-tag::before {
+  content: '';
+  display: block; width: 22px; height: 1px; background: var(--gold);
+}
+.col-divider {
+  width: 100%; height: 1px;
+  background: linear-gradient(90deg, var(--gold-dim), transparent 60%);
+  margin-top: 28px;
+}
+
+/* ── PRODUCT GRID ────────────────────────────── */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 18px;
+  margin-top: 52px;
+}
+@media (max-width: 900px)  { .product-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+@media (max-width: 500px)  { .product-grid { grid-template-columns: 1fr; } }
+
+/* ── PRODUCT CARD ────────────────────────────── */
+.product-card {
+  background: var(--forest-card);
+  border: 1px solid var(--border);
+  position: relative; overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.45s, transform 0.55s var(--ease-lux), box-shadow 0.55s;
+  display: flex; flex-direction: column;
+}
+.product-card:hover {
+  border-color: rgba(196,151,90,0.28);
+  transform: translateY(-8px);
+  box-shadow: 0 28px 64px rgba(0,0,0,0.5), 0 0 0 1px rgba(196,151,90,0.05);
+}
+.tier-noir .product-card { border-color: rgba(196,151,90,0.14); }
+.tier-noir .product-card:hover {
+  box-shadow: 0 32px 72px rgba(0,0,0,0.6), 0 0 0 1px rgba(196,151,90,0.1);
+}
+
+.card-img {
+  aspect-ratio: 3/4; overflow: hidden;
+  background: var(--forest-lit);
+  position: relative; flex-shrink: 0;
+}
+.card-img img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform 1s var(--ease-lux);
+}
+.product-card:hover .card-img img { transform: scale(1.07); }
+
+/* Subtle shimmer on hover */
+.card-img::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(196,151,90,0.08) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.product-card:hover .card-img::after { opacity: 1; }
+
+.badge {
+  position: absolute; z-index: 2;
+  font-family: var(--sans); font-size: 7.5px; font-weight: 600;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  padding: 5px 12px;
+}
+.badge-top-left  { top: 12px; left: 12px; }
+.badge-top-right { top: 12px; right: 12px; }
+.badge-gold { background: var(--gold); color: var(--forest); }
+.badge-dark {
+  background: rgba(6,13,8,0.82); color: var(--cream-dim);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+}
+.badge-status { display: flex; align-items: center; gap: 5px; }
+.status-dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+.dot-green  { background: #5DBE8A; }
+.dot-amber  { background: #D4A742; }
+.dot-grey   { background: #666; }
+
+.card-body {
+  padding: 20px 18px 22px;
+  display: flex; flex-direction: column; flex: 1;
+}
+.card-code {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 10px;
+}
+.card-code-inner {
+  font-family: var(--sans); font-size: 8px;
+  letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold-dim);
+}
+.card-material {
+  font-family: var(--sans); font-size: 7.5px;
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-dim);
+}
+.card-name {
+  font-family: var(--serif);
+  font-size: 1.1rem; font-weight: 400;
+  color: var(--cream); line-height: 1.25; margin-bottom: 8px;
+}
+.card-desc {
+  font-family: var(--serif2);
+  font-size: 0.83rem; font-style: italic;
+  color: var(--text-dim); line-height: 1.65;
+  margin-bottom: 14px; flex: 1;
+}
+.card-features {
+  display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px;
+}
+.card-feat {
+  font-family: var(--sans); font-size: 7px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--text-mid);
+  border: 1px solid var(--border); padding: 3px 8px;
+}
+.card-pricing {
+  display: flex; align-items: baseline; gap: 10px; margin-bottom: 16px;
+}
+.card-price {
+  font-family: var(--serif);
+  font-size: 1.35rem; font-weight: 500; color: var(--gold);
+}
+.card-was {
+  font-family: var(--sans); font-size: 0.7rem;
+  color: var(--text-dim); text-decoration: line-through;
+}
+.card-save { font-family: var(--sans); font-size: 0.62rem; color: #5DBE8A; }
+
+.card-actions { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+
+.btn-order-now {
+  padding: 13px 10px;
+  background: var(--gold); border: 1px solid var(--gold);
+  font-family: var(--sans); font-size: 0.62rem;
+  font-weight: 600; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--forest);
+  cursor: pointer; transition: background 0.3s;
+}
+.btn-order-now:hover { background: var(--gold-lt); }
+
+.btn-wa-quick {
+  padding: 13px 15px;
+  background: transparent;
+  border: 1px solid var(--border-lt);
+  color: var(--text-mid); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: border-color 0.3s, color 0.3s, background 0.3s;
+  text-decoration: none;
+}
+.btn-wa-quick:hover { border-color: #25D366; color: #25D366; background: rgba(37,211,102,0.05); }
+.btn-wa-quick svg { width: 16px; height: 16px; fill: currentColor; }
+
+/* ── WHY ZARIAH ──────────────────────────────── */
+#why-zariah {
+  background: var(--forest-deep);
+  padding: 120px 0;
+  position: relative;
+  overflow: hidden;
+}
+#why-zariah::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+#why-zariah::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* Decorative text watermark */
+.why-watermark {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--serif);
+  font-size: clamp(80px, 16vw, 200px);
+  font-weight: 600; letter-spacing: 0.12em;
+  color: rgba(196,151,90,0.022);
+  pointer-events: none; white-space: nowrap; user-select: none;
+  line-height: 1;
+}
+
+.why-header { text-align: center; margin-bottom: 64px; }
+.why-header .section-title { margin: 16px 0 18px; }
+.why-header p {
+  font-family: var(--serif2);
+  font-size: 1.05rem; font-style: italic;
+  color: var(--text-mid); max-width: 500px; margin: 0 auto;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  border: 1px solid var(--border);
+  background: var(--border);
+}
+@media (max-width: 900px)  { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px)  { .why-grid { grid-template-columns: 1fr; } }
+
+.why-card {
+  padding: 44px 36px;
+  background: var(--forest-card);
+  text-align: left;
+  position: relative; overflow: hidden;
+  transition: background 0.45s, transform 0.45s var(--ease-lux);
+}
+.why-card::before {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  transform: scaleX(0);
+  transition: transform 0.5s var(--ease-lux);
+}
+.why-card:hover { background: var(--forest-lit); }
+.why-card:hover::before { transform: scaleX(1); }
+
+.why-card-num {
+  font-family: var(--serif);
+  font-size: 3.5rem;
+  color: rgba(196,151,90,0.15);
+  line-height: 1; margin-bottom: 20px;
+  transition: color 0.4s;
+}
+.why-card:hover .why-card-num { color: rgba(196,151,90,0.25); }
+
+.why-card-icon {
+  width: 40px; height: 40px;
+  color: var(--gold); margin-bottom: 18px;
+}
+.why-card h4 {
+  font-family: var(--sans);
+  font-size: 0.72rem; font-weight: 500;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--cream); margin-bottom: 12px;
+}
+.why-card p {
+  font-family: var(--serif2);
+  font-size: 0.95rem; font-style: italic;
+  color: var(--text-mid); line-height: 1.65;
+}
+
+/* ── ABOUT ───────────────────────────────────── */
+#about {
+  background: var(--forest-mid);
+  position: relative; overflow: hidden;
+  padding: 130px 0;
+}
+.about-watermark {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--serif);
+  font-size: clamp(80px, 18vw, 220px);
+  font-weight: 600; letter-spacing: 0.08em;
+  color: rgba(196,151,90,0.024);
+  pointer-events: none; white-space: nowrap; user-select: none;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 72px; align-items: stretch;
+}
+.about-img-wrap { position: relative; height: auto; }
+.about-img-main {
+  aspect-ratio: 9/11; overflow: hidden; position: relative;
+  background: url('Images/hero2.jpg') center / cover no-repeat;
+  min-height: 520px;
+  box-shadow: 0 24px 48px rgba(0,0,0,0.48), inset 0 1px 0 rgba(196,151,90,0.12);
+}
+.about-img-main::after {
+  content: ''; position: absolute; inset: 0;
+  border: 1px solid var(--border); pointer-events: none;
+}
+.about-img-accent {
+  display: none;
+}
+.about-img-tag {
+  position: absolute;
+  bottom: 24px; left: 24px;
+  font-family: var(--sans);
+  font-size: 7.5px; letter-spacing: 0.44em;
+  text-transform: uppercase; color: var(--cream);
+  background: rgba(6,13,8,0.78);
+  border: 1px solid var(--border-lt);
+  padding: 12px 20px;
+  writing-mode: horizontal-tb;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.about-body { max-width: 560px; display: flex; flex-direction: column; justify-content: flex-start; }
+.about-body .section-title { margin: 14px 0 28px; }
+.about-body p {
+  font-family: var(--serif2);
+  font-size: 1.1rem; font-weight: 300;
+  color: var(--cream-dim); line-height: 1.95;
+  margin-bottom: 22px;
+}
+.about-pillars {
+  margin-top: 44px; padding-top: 44px;
+  border-top: 1px solid var(--border);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+}
+.pillar-num {
+  font-family: var(--serif);
+  font-size: 2.2rem; color: rgba(196,151,90,0.2);
+  line-height: 1; margin-bottom: 8px;
+}
+.pillar-title {
+  font-family: var(--sans);
+  font-size: 0.7rem; font-weight: 500;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--cream); margin-bottom: 7px;
+}
+.pillar-desc { font-size: 0.78rem; color: var(--text-dim); line-height: 1.65; }
+
+@media (max-width: 960px) {
+  .about-grid { grid-template-columns: 1fr; gap: 48px; }
+  .about-img-wrap { position: static; }
+  .about-img-main { aspect-ratio: 16/9; min-height: 360px; }
+  .about-body { max-width: 100%; }
+}
+
+@media (max-width: 640px) {
+  .about-grid { gap: 36px; }
+  .about-img-main { aspect-ratio: 3/4; min-height: 300px; }
+  .about-img-tag { font-size: 7px; padding: 10px 16px; }
+}
+
+/* ── REVIEWS ─────────────────────────────────── */
+#reviews {
+  background: var(--forest);
+  padding: 120px 0;
+  position: relative;
+}
+#reviews::before {
+  content: '';
+  position: absolute; top: 0; left: 5%; right: 5%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-lt), transparent);
+}
+
+.reviews-header { text-align: center; margin-bottom: 60px; }
+.reviews-header .section-title { margin: 16px 0 16px; }
+.stars-group { display: flex; gap: 5px; justify-content: center; }
+.star { color: var(--gold); font-size: 0.9rem; }
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 900px) { .reviews-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .reviews-grid { grid-template-columns: 1fr; } }
+
+.review-card {
+  padding: 36px 30px;
+  border: 1px solid var(--border);
+  background: var(--forest-card);
+  position: relative; overflow: hidden;
+  transition: border-color 0.4s, transform 0.4s var(--ease-lux);
+}
+.review-card::before {
+  content: '"';
+  position: absolute; top: -16px; left: 22px;
+  font-family: var(--serif); font-size: 10rem;
+  color: rgba(196,151,90,0.06); line-height: 1;
+  pointer-events: none;
+}
+.review-card:hover { border-color: var(--border-lt); transform: translateY(-5px); }
+.review-stars { display: flex; gap: 3px; margin-bottom: 20px; }
+.review-text {
+  font-family: var(--serif2);
+  font-size: 1rem; font-style: italic;
+  color: var(--cream-dim); line-height: 1.85;
+  margin-bottom: 26px;
+}
+.review-author {
+  display: flex; align-items: center; gap: 13px;
+  padding-top: 22px; border-top: 1px solid var(--border);
+}
+.review-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--forest-lit), var(--gold-dim));
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--serif); font-size: 0.95rem; color: var(--gold);
+  flex-shrink: 0;
+}
+.review-name {
+  font-family: var(--sans); font-size: 0.76rem;
+  letter-spacing: 0.1em; color: var(--cream);
+}
+.review-loc { font-size: 0.68rem; color: var(--text-dim); letter-spacing: 0.07em; }
+
+/* ── WA FLOAT ────────────────────────────────── */
+#wa-float { position: fixed; bottom: 28px; right: 24px; z-index: 1500; }
+.wa-btn {
+  display: flex; align-items: center; justify-content: center;
+  width: 58px; height: 58px;
+  background: #25D366; border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 6px 24px rgba(37,211,102,0.38);
+  animation: waPulse 3.4s ease-in-out infinite;
+  transition: transform 0.3s var(--ease-lux), box-shadow 0.3s;
+}
+.wa-btn:hover { transform: scale(1.1); animation: none; box-shadow: 0 12px 40px rgba(37,211,102,0.5); }
+.wa-btn svg { width: 28px; height: 28px; fill: white; }
+@keyframes waPulse {
+  0%,100% { box-shadow: 0 6px 24px rgba(37,211,102,0.38), 0 0 0 0 rgba(37,211,102,0.3); }
+  50%      { box-shadow: 0 6px 24px rgba(37,211,102,0.38), 0 0 0 14px rgba(37,211,102,0); }
+}
+
+/* ── ORDER MODAL ─────────────────────────────── */
+#modal-overlay {
+  position: fixed; inset: 0; z-index: 2000;
+  background: rgba(3,7,4,0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.45s var(--ease-lux);
+}
+#modal-overlay.open { opacity: 1; pointer-events: all; }
+
+.modal-box {
+  background: var(--forest-mid);
+  border: 1px solid var(--border-lt);
+  width: 100%; max-width: 560px;
+  max-height: 92svh; overflow-y: auto;
+  transform: translateY(30px) scale(0.97);
+  transition: transform 0.48s var(--ease-exp);
+  position: relative;
+}
+#modal-overlay.open .modal-box { transform: none; }
+
+.modal-top {
+  padding: 30px 34px 0;
+  display: flex; align-items: flex-start; justify-content: space-between;
+}
+.modal-top-left .eyebrow { margin-bottom: 4px; }
+.modal-title {
+  font-family: var(--serif);
+  font-size: 1.55rem; font-weight: 400; color: var(--cream);
+}
+.modal-close {
+  background: none; border: none; cursor: pointer;
+  color: var(--text-dim); font-size: 1.6rem;
+  line-height: 1; padding: 4px;
+  transition: color 0.3s;
+}
+.modal-close:hover { color: var(--gold); }
+
+.modal-product-summary {
+  margin: 20px 34px;
+  padding: 16px;
+  background: rgba(196,151,90,0.04);
+  border: 1px solid var(--border);
+  display: flex; align-items: center; gap: 14px;
+}
+.modal-product-img {
+  width: 66px; height: 66px; flex-shrink: 0; overflow: hidden;
+  background: var(--forest-lit);
+}
+.modal-product-img img { width: 100%; height: 100%; object-fit: cover; }
+.modal-product-name {
+  font-family: var(--serif); font-size: 1rem; color: var(--cream); margin-bottom: 4px;
+}
+.modal-product-price {
+  font-family: var(--serif); font-size: 1.12rem; color: var(--gold);
+}
+.modal-product-was {
+  font-family: var(--sans); font-size: 0.7rem; color: var(--text-dim);
+  text-decoration: line-through; margin-left: 8px;
+}
+.modal-note {
+  margin: 0 34px 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--serif2); font-size: 0.85rem;
+  font-style: italic; color: var(--text-dim);
+}
+.modal-body { padding: 26px 34px 34px; }
+.form-field { margin-bottom: 20px; }
+.form-label {
+  display: block;
+  font-family: var(--sans); font-size: 0.65rem;
+  font-weight: 500; letter-spacing: 0.24em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
+}
+.form-input, .form-textarea {
+  width: 100%; padding: 13px 16px;
+  background: rgba(255,255,255,0.025);
+  border: 1px solid var(--border);
+  font-family: var(--sans); font-size: 0.88rem;
+  color: var(--cream); outline: none;
+  transition: border-color 0.3s;
+  -webkit-appearance: none;
+}
+.form-input:focus, .form-textarea:focus { border-color: var(--gold-dim); }
+.form-input::placeholder, .form-textarea::placeholder { color: var(--text-dim); font-style: italic; }
+.form-textarea { resize: vertical; min-height: 80px; }
+
+.modal-submit-btn {
+  width: 100%; padding: 18px;
+  background: var(--gold); border: none;
+  font-family: var(--sans); font-size: 0.7rem;
+  font-weight: 600; letter-spacing: 0.32em;
+  text-transform: uppercase; color: var(--forest);
+  cursor: pointer; transition: background 0.3s;
+}
+.modal-submit-btn:hover { background: var(--gold-lt); }
+
+.modal-success {
+  display: none;
+  flex-direction: column; align-items: center; justify-content: center;
+  padding: 52px 34px; text-align: center; gap: 16px;
+}
+.modal-success.show { display: flex; }
+.modal-success svg { color: var(--gold); }
+.modal-success h4 {
+  font-family: var(--serif);
+  font-size: 1.65rem; font-weight: 400; color: var(--cream);
+}
+.modal-success p { font-family: var(--serif2); font-style: italic; color: var(--text-mid); }
+.modal-form-wrap.hidden { display: none; }
+
+.modal-redirect-note {
+  margin-top: 14px; text-align: center;
+  font-family: var(--serif2); font-size: 0.8rem;
+  font-style: italic; color: var(--text-dim);
+}
+#gform-iframe { display: none; width: 0; height: 0; border: none; }
+
+/* ── FOOTER ──────────────────────────────────── */
+#footer {
+  background: #030706;
+  border-top: 1px solid var(--border);
+  padding: 90px 0 44px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1fr;
+  gap: 56px; margin-bottom: 64px;
+}
+.footer-brand .wordmark {
+  font-family: var(--serif);
+  font-size: 1.7rem; font-weight: 400;
+  letter-spacing: 0.26em; color: var(--cream);
+  display: block; margin-bottom: 5px;
+}
+.footer-brand .tagline {
+  font-family: var(--serif2);
+  font-size: 0.88rem; font-style: italic;
+  color: var(--gold); letter-spacing: 0.08em;
+  display: block; margin-bottom: 22px;
+}
+.footer-brand p {
+  font-family: var(--serif2);
+  font-size: 0.9rem; font-style: italic;
+  color: var(--text-mid); line-height: 1.85;
+  max-width: 300px;
+}
+.footer-col h4 {
+  font-family: var(--sans); font-size: 0.68rem;
+  font-weight: 500; letter-spacing: 0.34em;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 24px;
+}
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: 13px; }
+.footer-col li a, .footer-col li span {
+  font-family: var(--sans); font-size: 0.78rem;
+  color: var(--text-dim); text-decoration: none;
+  letter-spacing: 0.04em; transition: color 0.3s;
+}
+.footer-col li a:hover { color: var(--gold-lt); }
+.footer-bottom {
+  padding-top: 28px; border-top: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 16px;
+}
+.footer-bottom p { font-size: 0.68rem; color: var(--text-dim); letter-spacing: 0.07em; }
+.footer-social { display: flex; gap: 10px; }
+.footer-social a {
+  width: 38px; height: 38px;
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-dim); text-decoration: none;
+  font-size: 0.68rem; letter-spacing: 0.1em;
+  transition: border-color 0.3s, color 0.3s;
+}
+.footer-social a:hover { border-color: var(--gold); color: var(--gold); }
+
+@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; } }
+@media (max-width: 540px) { .footer-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header id="navbar">
+  <div class="container nav-wrap">
+    <a href="#" class="nav-logo">
+      <span class="wordmark">ZARIAH STUDIO</span>
+      <span class="sub-tag">Carry Confidence Beautifully</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#featured-noir">Noir</a></li>
+        <li><a href="#col-noir">Collection</a></li>
+        <li><a href="#col-signature">Signature</a></li>
+        <li><a href="#col-essence">Essence</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </nav>
+
+    <a class="nav-fb" href="https://www.facebook.com/zariah.studioo" target="_blank" rel="noopener">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      Follow Us
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="#featured-noir" class="mob-link">Noir</a>
+  <a href="#col-noir" class="mob-link">Collection</a>
+  <a href="#col-signature" class="mob-link">Signature</a>
+  <a href="#col-essence" class="mob-link">Essence</a>
+  <a href="#about" class="mob-link">About</a>
+  <a href="#reviews" class="mob-link">Reviews</a>
+  <a class="mobile-fb" href="https://www.facebook.com/zariah.studioo" target="_blank">Follow on Facebook</a>
+</nav>
+
+<!-- ============================================================
+     HERO — CINEMATIC LUXURY OPENING
+     ============================================================ -->
+<section id="hero" aria-label="Hero">
+  <!-- Left panel — primary image -->
+  <div class="hero-panel hero-panel--left">
+    <img class="hero-photo" src="Images/hero.jpg" alt="Zariah Studio luxury handbag" fetchpriority="high">
+    <div class="hero-veil"></div>
+  </div>
+  <!-- Right panel — secondary image -->
+  <div class="hero-panel hero-panel--right">
+    <img class="hero-photo" src="Images/hero2.jpg" alt="Zariah Studio collection" fetchpriority="high">
+    <div class="hero-veil"></div>
+  </div>
+
+  <!-- Content overlay -->
+  <div class="hero-stage">
+    <div class="hero-content">
+      <span class="hero-eyebrow">New Collection — 2025</span>
+
+      <div class="hero-ctas">
+        <a href="#featured-noir" class="btn-gold">
+          <span>Explore Noir</span>
+          <svg width="17" height="9" viewBox="0 0 18 9" fill="none"><path d="M1 4.5H17M13 1L17 4.5L13 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        </a>
+        <a href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27d%20love%20to%20explore%20your%20collection." target="_blank" class="btn-ghost">
+          Order via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom info bar -->
+  <div class="hero-infobar">
+    <div class="hero-infobar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+      <span><strong>473+</strong> Satisfied Customers</span>
+    </div>
+    <div class="hero-infobar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+      <span>Free <strong>COD Nationwide</strong></span>
+    </div>
+    <div class="hero-infobar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      <span><strong>Premium Leather</strong> — Every Piece</span>
+    </div>
+    <div class="hero-infobar-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01M12 3a9 9 0 110 18A9 9 0 0112 3z"/></svg>
+      <span>WhatsApp <strong>Instant Support</strong></span>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     TRUST MARQUEE RIBBON
+     ============================================================ -->
+<div id="trust" aria-label="Trust indicators">
+  <div class="trust-scroll-wrap">
+    <div class="trust-items" id="trust-items">
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+        <span><strong>473+</strong> Satisfied Customers</span>
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01M12 3a9 9 0 110 18A9 9 0 0112 3z"/></svg>
+        <span>Free <strong>Cash on Delivery</strong> Nationwide</span>
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <span>WhatsApp <strong>Instant Support</strong></span>
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+        <span>Delivery <strong>2–4 Business Days</strong></span>
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span><strong>Premium Materials</strong> — Every Piece</span>
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>Secure <strong>Verified Orders</strong></span>
+      </div>
+    </div>
+    <div class="trust-items" aria-hidden="true" id="trust-items-dup"></div>
+  </div>
+</div>
+
+<!-- ============================================================
+     FEATURED NOIR — CINEMATIC REVEAL
+     ============================================================ -->
+<section id="featured-noir">
+  <div class="noir-ambient"></div>
+  <div class="noir-ambient-left"></div>
+  <div class="container">
+
+    <div class="featured-eyebrow-wrap reveal">
+      <span class="line"></span>
+      <span>Featured Genuine Leather Collection</span>
+      <span class="line line-r"></span>
+    </div>
+
+    <div class="noir-layout">
+      <div>
+        <p class="eyebrow reveal">Elite · Genuine Leather · Limited</p>
+        <h2 class="noir-heading reveal reveal-d1">Zariah <em>Noir</em></h2>
+        <p class="noir-subheading reveal reveal-d2">"Crafted for women who carry elegance with presence."</p>
+        <p class="noir-description reveal reveal-d3">The Zariah Noir collection represents the pinnacle of our craft. Hewn from the finest genuine leather, each silhouette is a meditation in restraint — where every stitch, every clasp, every proportion speaks the language of enduring luxury.</p>
+        <div class="noir-features reveal reveal-d3">
+          <span class="noir-tag">Genuine Leather</span>
+          <span class="noir-tag">Premium Hardware</span>
+          <span class="noir-tag">Limited Edition</span>
+          <span class="noir-tag">Hand-Finished</span>
+          <span class="noir-tag">Luxury Lining</span>
+        </div>
+        <div class="noir-ctas reveal reveal-d4">
+          <a href="#col-noir" class="btn-gold">
+            <span>Explore Noir</span>
+            <svg width="16" height="9" viewBox="0 0 18 9" fill="none"><path d="M1 4.5H17M13 1L17 4.5L13 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </a>
+          <a href="https://wa.me/8801642779056?text=Hi%2C%20I%20want%20to%20inquire%20about%20the%20Zariah%20Noir%20collection." target="_blank" class="btn-ghost">
+            Order via WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="noir-products reveal reveal-d2">
+        <div class="noir-product-card">
+          <div class="noir-card-img">
+            <img src="Images/Noir01.jpg" alt="Noir Éclipse" loading="lazy">
+            <div class="noir-card-overlay">
+              <span class="noir-card-badge">Best Seller</span>
+              <div class="noir-card-name">Noir Éclipse</div>
+              <div class="noir-card-pricing">
+                <span class="noir-card-price">৳6,500</span>
+                <span class="noir-card-was">৳9,500</span>
+              </div>
+              <button class="noir-card-btn" onclick="openModal('Noir Éclipse','Zariah Noir','৳6,500','৳9,500','Images/Noir01.jpg','Genuine Leather')">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="noir-product-card">
+          <div class="noir-card-img">
+            <img src="Images/Noir02.jpg" alt="Noir Royale" loading="lazy">
+            <div class="noir-card-overlay">
+              <span class="noir-card-badge">Limited</span>
+              <div class="noir-card-name">Noir Royale</div>
+              <div class="noir-card-pricing">
+                <span class="noir-card-price">৳6,500</span>
+                <span class="noir-card-was">৳9,500</span>
+              </div>
+              <button class="noir-card-btn" onclick="openModal('Noir Royale','Zariah Noir','৳6,500','৳9,500','Images/Noir02.jpg','Genuine Leather')">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ZARIAH NOIR COLLECTION — FULL GRID
+     ============================================================ -->
+<section class="collection-section tier-noir" id="col-noir" style="background: var(--forest-mid);">
+  <div class="container">
+    <div class="col-header reveal">
+      <div class="col-header-top">
+        <div>
+          <span class="col-tier-badge">Elite Luxury</span>
+          <h2 class="col-title">Zariah <em>Noir</em></h2>
+          <p class="col-subtitle">The pinnacle of our craft. Genuine leather. Enduring sophistication.</p>
+          <span class="col-material-tag">Genuine Leather — Hand-Finished</span>
+        </div>
+      </div>
+      <div class="col-divider"></div>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card reveal" style="border-color: rgba(196,151,90,0.16);">
+        <div class="card-img">
+          <img src="Images/Noir01.jpg" alt="Noir Éclipse" loading="lazy">
+          <span class="badge badge-top-left badge-gold">Best Seller</span>
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">N — 01</span><span class="card-material">Genuine Leather</span></div>
+          <h3 class="card-name">Noir Éclipse</h3>
+          <p class="card-desc">Structured tote with timeless gold hardware and hand-stitched detailing. The ultimate power bag.</p>
+          <div class="card-features">
+            <span class="card-feat">Genuine Leather</span>
+            <span class="card-feat">Gold Hardware</span>
+            <span class="card-feat">Hand-Stitched</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳6,500</span>
+            <span class="card-was">৳9,500</span>
+            <span class="card-save">Save ৳3,000</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Noir Éclipse','Zariah Noir','৳6,500','৳9,500','Images/Noir01.jpg','Genuine Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Noir%20%C3%89clipse%20(N-01)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d1" style="border-color: rgba(196,151,90,0.16);">
+        <div class="card-img">
+          <img src="Images/Noir02.jpg" alt="Noir Royale" loading="lazy">
+          <span class="badge badge-top-left badge-gold">Limited</span>
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-amber"></span>Limited
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">N — 02</span><span class="card-material">Genuine Leather</span></div>
+          <h3 class="card-name">Noir Royale</h3>
+          <p class="card-desc">Half-moon crescent silhouette. Minimal form with a deeply luxurious hand feel and chain strap.</p>
+          <div class="card-features">
+            <span class="card-feat">Crescent Form</span>
+            <span class="card-feat">Chain Strap</span>
+            <span class="card-feat">Silk Lining</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳6,500</span>
+            <span class="card-was">৳9,500</span>
+            <span class="card-save">Save ৳3,000</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Noir Royale','Zariah Noir','৳6,500','৳9,500','Images/Noir02.jpg','Genuine Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Noir%20Royale%20(N-02)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d2" style="border-color: rgba(196,151,90,0.16);">
+        <div class="card-img">
+          <img src="Images/Noir03.jpg" alt="Noir Atelier" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">N — 03</span><span class="card-material">Genuine Leather</span></div>
+          <h3 class="card-name">Noir Atelier</h3>
+          <p class="card-desc">Evening clutch with magnetic closure and raw-edge stitching. Crafted for unforgettable entrances.</p>
+          <div class="card-features">
+            <span class="card-feat">Magnetic Closure</span>
+            <span class="card-feat">Silk Interior</span>
+            <span class="card-feat">Artisan Stitching</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳6,500</span>
+            <span class="card-was">৳9,500</span>
+            <span class="card-save">Save ৳3,000</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Noir Atelier','Zariah Noir','৳6,500','৳9,500','Images/Noir03.jpg','Genuine Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Noir%20Atelier%20(N-03)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d3" style="border-color: rgba(196,151,90,0.16);">
+        <div class="card-img">
+          <img src="Images/Noir04.jpg" alt="Noir Prestige" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">N — 04</span><span class="card-material">Genuine Leather</span></div>
+          <h3 class="card-name">Noir Prestige</h3>
+          <p class="card-desc">Classic satchel proportions reimagined with contemporary luxury hardware and supple full-grain leather.</p>
+          <div class="card-features">
+            <span class="card-feat">Full-Grain</span>
+            <span class="card-feat">Structured Base</span>
+            <span class="card-feat">Premium Zip</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳6,500</span>
+            <span class="card-was">৳9,500</span>
+            <span class="card-save">Save ৳3,000</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Noir Prestige','Zariah Noir','৳6,500','৳9,500','Images/Noir04.jpg','Genuine Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Noir%20Prestige%20(N-04)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d4" style="border-color: rgba(196,151,90,0.16);">
+        <div class="card-img">
+          <img src="Images/Noir05.jpg" alt="Noir Minuit" loading="lazy">
+          <span class="badge badge-top-left badge-gold">Limited</span>
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-amber"></span>Limited
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">N — 05</span><span class="card-material">Genuine Leather</span></div>
+          <h3 class="card-name">Noir Minuit</h3>
+          <p class="card-desc">Chain shoulder bag with velvet-touch leather exterior. A collector's silhouette — made in limited runs.</p>
+          <div class="card-features">
+            <span class="card-feat">Chain Shoulder</span>
+            <span class="card-feat">Velvet Touch</span>
+            <span class="card-feat">Limited Run</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳6,500</span>
+            <span class="card-was">৳9,500</span>
+            <span class="card-save">Save ৳3,000</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Noir Minuit','Zariah Noir','৳6,500','৳9,500','Images/Noir05.jpg','Genuine Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Noir%20Minuit%20(N-05)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ZARIAH SIGNATURE COLLECTION
+     ============================================================ -->
+<section class="collection-section tier-signature" id="col-signature">
+  <div class="container">
+    <div class="col-header reveal">
+      <div class="col-header-top">
+        <div>
+          <span class="col-tier-badge">Premium Collection</span>
+          <h2 class="col-title">Zariah <em>Signature</em></h2>
+          <p class="col-subtitle">Where refined craftsmanship meets aspirational femininity.</p>
+          <span class="col-material-tag">Premium Vegan Leather</span>
+        </div>
+      </div>
+      <div class="col-divider"></div>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card reveal">
+        <div class="card-img">
+          <img src="Images/signature01.jpg" alt="Signature Verona" loading="lazy">
+          <span class="badge badge-top-left badge-gold">Best Seller</span>
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">S — 01</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Signature Verona</h3>
+          <p class="card-desc">Structured satchel with sculptural gold hardware. For the woman who commands every room.</p>
+          <div class="card-features">
+            <span class="card-feat">Gold Hardware</span>
+            <span class="card-feat">Structured Form</span>
+            <span class="card-feat">Satin Lining</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳4,990</span>
+            <span class="card-was">৳6,900</span>
+            <span class="card-save">Save ৳1,910</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Signature Verona','Zariah Signature','৳4,990','৳6,900','Images/signature01.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Signature%20Verona%20(S-01)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d1">
+        <div class="card-img">
+          <img src="Images/signature02.jpg" alt="Signature Milano" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-amber"></span>Limited
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">S — 02</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Signature Milano</h3>
+          <p class="card-desc">Chain-strap evening bag with quilted panel and antique gold finish. Understated glamour.</p>
+          <div class="card-features">
+            <span class="card-feat">Chain Strap</span>
+            <span class="card-feat">Quilted Panel</span>
+            <span class="card-feat">Turn-Lock</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳4,990</span>
+            <span class="card-was">৳6,900</span>
+            <span class="card-save">Save ৳1,910</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Signature Milano','Zariah Signature','৳4,990','৳6,900','Images/signature02.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Signature%20Milano%20(S-02)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d2">
+        <div class="card-img">
+          <img src="Images/signature03.jpg" alt="Signature Celeste" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">S — 03</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Signature Celeste</h3>
+          <p class="card-desc">Saddle bag silhouette with arc flap and premium ring hardware. Effortless everyday luxury.</p>
+          <div class="card-features">
+            <span class="card-feat">Arc Flap</span>
+            <span class="card-feat">Ring Hardware</span>
+            <span class="card-feat">Adjustable Strap</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳4,990</span>
+            <span class="card-was">৳6,900</span>
+            <span class="card-save">Save ৳1,910</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Signature Celeste','Zariah Signature','৳4,990','৳6,900','Images/signature03.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Signature%20Celeste%20(S-03)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d3">
+        <div class="card-img">
+          <img src="Images/signature04.jpg" alt="Signature Aria" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">S — 04</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Signature Aria</h3>
+          <p class="card-desc">Structured tote with clean geometric lines and interior organisation. Work to weekend.</p>
+          <div class="card-features">
+            <span class="card-feat">Structured Form</span>
+            <span class="card-feat">Multi-Pocket</span>
+            <span class="card-feat">Zip Top</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳4,990</span>
+            <span class="card-was">৳6,900</span>
+            <span class="card-save">Save ৳1,910</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Signature Aria','Zariah Signature','৳4,990','৳6,900','Images/signature04.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Signature%20Aria%20(S-04)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d4">
+        <div class="card-img">
+          <img src="Images/signature05.jpg" alt="Signature Luxe Clutch" loading="lazy">
+          <span class="badge badge-top-left badge-gold">Limited</span>
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-amber"></span>Limited
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">S — 05</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Signature Luxe Clutch</h3>
+          <p class="card-desc">Velvet-trim evening clutch with crystal-inspired clasp. The ultimate formal statement.</p>
+          <div class="card-features">
+            <span class="card-feat">Velvet Trim</span>
+            <span class="card-feat">Crystal Clasp</span>
+            <span class="card-feat">Wrist Strap</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳4,990</span>
+            <span class="card-was">৳6,900</span>
+            <span class="card-save">Save ৳1,910</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Signature Luxe Clutch','Zariah Signature','৳4,990','৳6,900','Images/signature05.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Signature%20Luxe%20Clutch%20(S-05)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ZARIAH ESSENCE COLLECTION
+     ============================================================ -->
+<section class="collection-section tier-essence" id="col-essence" style="background: var(--forest-mid);">
+  <div class="container">
+    <div class="col-header reveal">
+      <div class="col-header-top">
+        <div>
+          <span class="col-tier-badge">Entry Luxury</span>
+          <h2 class="col-title">Zariah <em>Essence</em></h2>
+          <p class="col-subtitle">Elegant simplicity. Everyday luxury. Refined for the modern woman.</p>
+          <span class="col-material-tag">Premium Vegan Leather</span>
+        </div>
+      </div>
+      <div class="col-divider"></div>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card reveal">
+        <div class="card-img">
+          <img src="Images/essence01.jpg" alt="Essence Luna" loading="lazy">
+          <span class="badge badge-top-left badge-gold">Best Seller</span>
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">E — 01</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Essence Luna</h3>
+          <p class="card-desc">Soft arched silhouette with gold-toned hardware. Designed for elegant everyday presence.</p>
+          <div class="card-features">
+            <span class="card-feat">Gold Hardware</span>
+            <span class="card-feat">Magnetic Closure</span>
+            <span class="card-feat">Soft Lining</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳2,990</span>
+            <span class="card-was">৳4,290</span>
+            <span class="card-save">Save ৳1,300</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Essence Luna','Zariah Essence','৳2,990','৳4,290','Images/essence01.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Essence%20Luna%20(E-01).%20Please%20share%20details." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d1">
+        <div class="card-img">
+          <img src="Images/essence02.jpg" alt="Essence Soleil" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">E — 02</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Essence Soleil</h3>
+          <p class="card-desc">Compact crossbody with warm gold clasp. Minimal sophistication with timeless femininity.</p>
+          <div class="card-features">
+            <span class="card-feat">Crossbody Strap</span>
+            <span class="card-feat">Snap Closure</span>
+            <span class="card-feat">Structured</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳2,990</span>
+            <span class="card-was">৳4,290</span>
+            <span class="card-save">Save ৳1,300</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Essence Soleil','Zariah Essence','৳2,990','৳4,290','Images/essence02.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Essence%20Soleil%20(E-02)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d2">
+        <div class="card-img">
+          <img src="Images/essence03.jpg" alt="Essence Bloom" loading="lazy">
+          <span class="badge badge-top-left badge-gold">New</span>
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-amber"></span>Limited
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">E — 03</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Essence Bloom</h3>
+          <p class="card-desc">Bucket silhouette with drawstring top and tassel accent. Effortless chic.</p>
+          <div class="card-features">
+            <span class="card-feat">Drawstring Top</span>
+            <span class="card-feat">Tassel Detail</span>
+            <span class="card-feat">Inner Pocket</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳2,990</span>
+            <span class="card-was">৳4,290</span>
+            <span class="card-save">Save ৳1,300</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Essence Bloom','Zariah Essence','৳2,990','৳4,290','Images/essence03.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Essence%20Bloom%20(E-03)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d3">
+        <div class="card-img">
+          <img src="Images/essence04.jpg" alt="Essence Petal" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">E — 04</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Essence Petal</h3>
+          <p class="card-desc">Flap shoulder bag with soft-curved body. Feminine presence for every occasion.</p>
+          <div class="card-features">
+            <span class="card-feat">Flap Design</span>
+            <span class="card-feat">Shoulder Strap</span>
+            <span class="card-feat">Suede Lining</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳2,990</span>
+            <span class="card-was">৳4,290</span>
+            <span class="card-save">Save ৳1,300</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Essence Petal','Zariah Essence','৳2,990','৳4,290','Images/essence04.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Essence%20Petal%20(E-04)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal reveal-d4">
+        <div class="card-img">
+          <img src="Images/essence05.jpg" alt="Essence Dusk" loading="lazy">
+          <span class="badge badge-top-right badge-dark badge-status">
+            <span class="status-dot dot-green"></span>In Stock
+          </span>
+        </div>
+        <div class="card-body">
+          <div class="card-code"><span class="card-code-inner">E — 05</span><span class="card-material">Vegan Leather</span></div>
+          <h3 class="card-name">Essence Dusk</h3>
+          <p class="card-desc">Mini tote with twin handles — the refined everyday companion, redefined.</p>
+          <div class="card-features">
+            <span class="card-feat">Top Handles</span>
+            <span class="card-feat">Zip Closure</span>
+            <span class="card-feat">Spacious Interior</span>
+          </div>
+          <div class="card-pricing">
+            <span class="card-price">৳2,990</span>
+            <span class="card-was">৳4,290</span>
+            <span class="card-save">Save ৳1,300</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-order-now" onclick="openModal('Essence Dusk','Zariah Essence','৳2,990','৳4,290','Images/essence05.jpg','Vegan Leather')">Order Now</button>
+            <a class="btn-wa-quick" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27m%20interested%20in%20the%20Essence%20Dusk%20(E-05)." target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY CHOOSE ZARIAH — LUXURY TRUST EDITORIAL
+     ============================================================ -->
+<section id="why-zariah">
+  <div class="why-watermark">ZARIAH</div>
+  <div class="container">
+
+    <div class="why-header reveal">
+      <span class="eyebrow">Why Zariah</span>
+      <h2 class="section-title">Confidence in <em>Every</em> Order</h2>
+      <p>Six reasons women across Bangladesh choose Zariah Studio for their most important moments.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-card-num">01</div>
+        <svg class="why-card-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M22 4l4.5 9.1 10.1 1.5-7.3 7.1 1.7 10-9-4.7-9 4.7 1.7-10L7.4 14.6l10.1-1.5L22 4z"/>
+        </svg>
+        <h4>473+ Happy Women</h4>
+        <p>Trusted by women across every district of Bangladesh who choose elegance daily.</p>
+      </div>
+      <div class="why-card reveal reveal-d1">
+        <div class="why-card-num">02</div>
+        <svg class="why-card-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="4" y="10" width="36" height="26" rx="2"/>
+          <path d="M12 10V8a10 10 0 0120 0v2"/>
+          <circle cx="22" cy="23" r="3"/>
+        </svg>
+        <h4>Cash on Delivery</h4>
+        <p>Free COD available to every district across Bangladesh — no advance payment needed.</p>
+      </div>
+      <div class="why-card reveal reveal-d2">
+        <div class="why-card-num">03</div>
+        <svg class="why-card-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M38 22H6M20 10L8 22l12 12"/>
+          <rect x="24" y="8" width="14" height="28" rx="2"/>
+        </svg>
+        <h4>Fast Delivery</h4>
+        <p>2–4 business days nationwide. Chittagong orders delivered within 24 hours.</p>
+      </div>
+      <div class="why-card reveal reveal-d3">
+        <div class="why-card-num">04</div>
+        <svg class="why-card-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="4" y="6" width="36" height="28" rx="2"/>
+          <path d="M4 18h36M14 14h4M14 26h16"/>
+        </svg>
+        <h4>WhatsApp Support</h4>
+        <p>Our team responds within 30 minutes via WhatsApp for any query or order update.</p>
+      </div>
+      <div class="why-card reveal reveal-d4">
+        <div class="why-card-num">05</div>
+        <svg class="why-card-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M22 4C13 4 6 11 6 22s7 18 16 18 16-8 16-18S31 4 22 4z"/>
+          <path d="M15 22l6 6 9-11" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h4>Premium Quality</h4>
+        <p>Every piece passes rigorous quality review before it earns the Zariah name.</p>
+      </div>
+      <div class="why-card reveal reveal-d5">
+        <div class="why-card-num">06</div>
+        <svg class="why-card-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M22 8l3 8h8l-6.5 5 2.5 8L22 24l-7 5 2.5-8L11 16h8z"/>
+          <path d="M22 38v-6M8 22H4M40 22h-4"/>
+        </svg>
+        <h4>Luxury Packaging</h4>
+        <p>Every order arrives in signature Zariah packaging — an experience from the first touch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     OUR STORY — ABOUT SECTION
+     ============================================================ -->
+<section id="about" class="u-section">
+  <div class="about-watermark">ZARIAH</div>
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img-main"></div>
+        <div class="about-img-accent"></div>
+        <div class="about-img-tag">Est. 2024</div>
+      </div>
+      <div class="about-body">
+        <span class="eyebrow reveal">Our Story</span>
+        <h2 class="section-title reveal reveal-d1">The Zariah <em>Vision</em></h2>
+        <p class="reveal reveal-d2">Zariah Studio was born from a single, unwavering belief: that a woman's handbag is not merely an accessory — it is a declaration. Every piece in our collection is curated with the modern woman in mind; one who moves through the world with quiet authority, and whose elegance speaks before she enters the room.</p>
+        <p class="reveal reveal-d3">We offer two worlds of luxury: the Zariah Noir, fashioned from the finest genuine leather for those who demand nothing but the authentic, and our Signature and Essence collections — crafted from premium vegan leather for the woman who values both beauty and conscience.</p>
+        <div class="about-pillars reveal reveal-d4">
+          <div class="about-pillar">
+            <div class="pillar-num">01</div>
+            <div class="pillar-title">Timeless Design</div>
+            <div class="pillar-desc">Silhouettes that outlive seasons — crafted to be carried through decades.</div>
+          </div>
+          <div class="about-pillar">
+            <div class="pillar-num">02</div>
+            <div class="pillar-title">Premium Materials</div>
+            <div class="pillar-desc">Genuine leather & curated vegan alternatives. No compromise, ever.</div>
+          </div>
+          <div class="about-pillar">
+            <div class="pillar-num">03</div>
+            <div class="pillar-title">Curated Selection</div>
+            <div class="pillar-desc">Small, intentional collections. Quality over volume — always.</div>
+          </div>
+          <div class="about-pillar">
+            <div class="pillar-num">04</div>
+            <div class="pillar-title">For Every Woman</div>
+            <div class="pillar-desc">Three tiers, one standard of elegance. Luxury that belongs in real life.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REVIEWS
+     ============================================================ -->
+<section id="reviews">
+  <div class="container">
+    <div class="reviews-header reveal">
+      <span class="eyebrow">Customer Experiences</span>
+      <h2 class="section-title">What Our Women Say</h2>
+      <div class="stars-group">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+      </div>
+      <p style="font-family:var(--serif2);font-style:italic;color:var(--text-mid);margin-top:12px;font-size:0.9rem;">473+ women carrying Zariah with confidence</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="review-text">"The quality genuinely exceeded my expectations. From the stitching to the material — everything felt premium the moment I opened the packaging. I've already recommended Zariah to three friends."</p>
+        <div class="review-author">
+          <div class="review-avatar">F</div>
+          <div><div class="review-name">Fahmida R.</div><div class="review-loc">Dhaka</div></div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-d1">
+        <div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="review-text">"I ordered the Signature collection and received it in two days. The packaging was beautiful — it felt like unwrapping a gift. The bag itself is even more elegant in person."</p>
+        <div class="review-author">
+          <div class="review-avatar">N</div>
+          <div><div class="review-name">Nusrat K.</div><div class="review-loc">Chittagong</div></div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-d2">
+        <div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="review-text">"Finally a Bangladeshi brand that understands what women want. The Noir collection is stunning — it doesn't look local at all. International quality, delivered to my door."</p>
+        <div class="review-author">
+          <div class="review-avatar">S</div>
+          <div><div class="review-name">Sabrina M.</div><div class="review-loc">Sylhet</div></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="review-text">"The WhatsApp ordering process was so smooth. Got confirmation instantly, delivery was on time, and the leather feels completely authentic. Worth every taka."</p>
+        <div class="review-author">
+          <div class="review-avatar">R</div>
+          <div><div class="review-name">Rabeya H.</div><div class="review-loc">Rajshahi</div></div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-d1">
+        <div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="review-text">"I gifted the Noir Atelier to my mother for Eid and she was overwhelmed. The box, the tissue, the ribbon — every detail communicated luxury. Zariah understands gifting."</p>
+        <div class="review-author">
+          <div class="review-avatar">M</div>
+          <div><div class="review-name">Mehnaz T.</div><div class="review-loc">Khulna</div></div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-d2">
+        <div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <p class="review-text">"I was hesitant about ordering online, but Zariah's team was so responsive. The Essence Luna is now my everyday bag. Understated, elegant, and people stop me on the street to ask about it."</p>
+        <div class="review-author">
+          <div class="review-avatar">T</div>
+          <div><div class="review-name">Taslima A.</div><div class="review-loc">Comilla</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FLOATING WHATSAPP BUTTON
+     ============================================================ -->
+<div id="wa-float">
+  <a class="wa-btn" href="https://wa.me/8801642779056?text=Hi%20Zariah%20Studio%2C%20I%27d%20like%20to%20explore%20your%20collection." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.426A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.053-1.111l-.29-.173-3.007.866.841-3.076-.19-.307A7.96 7.96 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+    </svg>
+  </a>
+</div>
+
+<!-- ============================================================
+     ORDER MODAL — GOOGLE FORM INTEGRATION
+     ============================================================ -->
+<div id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+  <div class="modal-box">
+    <div class="modal-top">
+      <div class="modal-top-left">
+        <span class="eyebrow">Place Your Order</span>
+        <h3 class="modal-title" id="modal-heading">Order Details</h3>
+      </div>
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+    </div>
+
+    <div class="modal-product-summary">
+      <div class="modal-product-img">
+        <img id="modal-img" src="" alt="Product">
+      </div>
+      <div class="modal-product-info">
+        <div class="modal-product-name" id="modal-pname">—</div>
+        <span class="modal-product-price" id="modal-pprice">—</span>
+        <span class="modal-product-was" id="modal-pwas">—</span>
+        <div style="font-family:var(--sans);font-size:0.62rem;color:var(--text-dim);letter-spacing:0.15em;margin-top:5px;" id="modal-pmat">—</div>
+      </div>
+    </div>
+
+    <p class="modal-note">After submitting, you'll be redirected to WhatsApp to finalise your order. We respond within 30 minutes.</p>
+
+    <div class="modal-body">
+      <div class="modal-form-wrap" id="modal-form-wrap">
+        <div class="form-field">
+          <label class="form-label" for="m-name">Full Name</label>
+          <input class="form-input" type="text" id="m-name" placeholder="Your full name" required autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="m-phone">Phone Number</label>
+          <input class="form-input" type="tel" id="m-phone" placeholder="e.g. 01XXXXXXXXX" required autocomplete="tel">
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="m-address">Delivery Address</label>
+          <textarea class="form-textarea" id="m-address" placeholder="Full address including district and thana" required></textarea>
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="m-notes">Additional Notes <span style="font-weight:300;text-transform:none;letter-spacing:0;color:var(--text-dim)">(optional)</span></label>
+          <textarea class="form-textarea" id="m-notes" placeholder="Colour preference, gift wrapping, etc." style="min-height:56px"></textarea>
+        </div>
+        <button class="modal-submit-btn" onclick="submitOrder()">CONFIRM ORDER &amp; PROCEED TO WHATSAPP</button>
+        <p class="modal-redirect-note">Our team responds within 30 minutes via WhatsApp.</p>
+      </div>
+
+      <div class="modal-success" id="modal-success">
+        <svg width="52" height="52" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="26" cy="26" r="24"/>
+          <path d="M16 26l8 8 14-16" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h4>Order Received!</h4>
+        <p>Redirecting you to WhatsApp to confirm your delivery…</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Hidden Google Form iframe for silent submission -->
+<iframe id="gform-iframe" name="gform-iframe"></iframe>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="wordmark">ZARIAH STUDIO</span>
+        <span class="tagline">Carry Confidence Beautifully</span>
+        <p>Luxury handbags curated for women who carry elegance in everything they do. Three collections, one unwavering standard.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#col-noir">Zariah Noir</a></li>
+          <li><a href="#col-signature">Zariah Signature</a></li>
+          <li><a href="#col-essence">Zariah Essence</a></li>
+          <li><a href="#featured-noir">Featured Edit</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Delivery</h4>
+        <ul>
+          <li><span>Free COD — Nationwide</span></li>
+          <li><span>2–4 Business Days</span></li>
+          <li><span>Chittagong: 24 Hours</span></li>
+          <li><span>Secure Packaging</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://wa.me/8801642779056" target="_blank">WhatsApp Orders</a></li>
+          <li><a href="https://www.facebook.com/zariah.studioo" target="_blank">Facebook Page</a></li>
+          <li><span>+880 1642 779056</span></li>
+          <li><span>Chittagong, Bangladesh</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Zariah Studio. All rights reserved. Crafted with elegance in Bangladesh.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/zariah.studioo" target="_blank" rel="noopener" aria-label="Facebook">fb</a>
+        <a href="https://wa.me/8801642779056" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT — ALL SYSTEMS PRESERVED + ENHANCED
+     ============================================================ -->
+<script>
+// ── NAVBAR SCROLL ─────────────────────────────
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+// ── HAMBURGER MENU ────────────────────────────
+const hamburger = document.getElementById('hamburger');
+const mobileNav = document.getElementById('mobile-nav');
+
+hamburger.addEventListener('click', () => {
+  const open = mobileNav.classList.toggle('open');
+  hamburger.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+
+document.querySelectorAll('.mob-link, .mobile-fb').forEach(link => {
+  link.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    hamburger.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+// ── TRUST MARQUEE DUPLICATE ───────────────────
+const original = document.getElementById('trust-items');
+const dup      = document.getElementById('trust-items-dup');
+if (original && dup) { dup.innerHTML = original.innerHTML; }
+
+// ── SCROLL REVEAL ─────────────────────────────
+function revealObserver() {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal:not(.visible), .reveal-scale:not(.visible)').forEach(el => io.observe(el));
+}
+revealObserver();
+
+// ── MODAL STATE ───────────────────────────────
+let _currentProduct  = '';
+let _currentCategory = '';
+let _currentPrice    = '';
+let _currentWas      = '';
+let _currentImg      = '';
+let _currentMaterial = '';
+
+// ── OPEN MODAL ────────────────────────────────
+function openModal(name, category, price, was, img, material) {
+  _currentProduct  = name;
+  _currentCategory = category;
+  _currentPrice    = price;
+  _currentWas      = was;
+  _currentImg      = img;
+  _currentMaterial = material;
+
+  document.getElementById('modal-pname').textContent    = name;
+  document.getElementById('modal-pprice').textContent   = price;
+  document.getElementById('modal-pwas').textContent     = was;
+  document.getElementById('modal-pmat').textContent     = material + ' · ' + category;
+  document.getElementById('modal-img').src              = img;
+  document.getElementById('modal-img').alt              = name;
+  document.getElementById('modal-heading').textContent  = name;
+
+  document.getElementById('modal-form-wrap').classList.remove('hidden');
+  document.getElementById('modal-success').classList.remove('show');
+
+  document.getElementById('modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+
+  setTimeout(() => {
+    const firstInput = document.getElementById('m-name');
+    if (firstInput) firstInput.focus();
+  }, 300);
+}
+
+// ── CLOSE MODAL ───────────────────────────────
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('modal-overlay').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeModal();
+});
+
+// ── SUBMIT ORDER ──────────────────────────────
+function submitOrder() {
+  const name    = document.getElementById('m-name').value.trim();
+  const phone   = document.getElementById('m-phone').value.trim();
+  const address = document.getElementById('m-address').value.trim();
+  const notes   = document.getElementById('m-notes').value.trim();
+
+  if (!name || !phone || !address) {
+    alert('Please fill in your name, phone number, and delivery address to proceed.');
+    return;
+  }
+
+  // ── GOOGLE FORM SILENT SUBMISSION ─────────────
+  // INSTRUCTIONS: Replace ACTION_URL with your Google Form action URL
+  // Replace entry.XXXXXXX values with your actual Google Form entry IDs
+  const GOOGLE_FORM_ACTION = 'YOUR_GOOGLE_FORM_ACTION_URL_HERE';
+  const GOOGLE_FORM_FIELDS = {
+    name:     'entry.000000001',
+    phone:    'entry.000000002',
+    address:  'entry.000000003',
+    product:  'entry.000000004',
+    category: 'entry.000000005',
+    price:    'entry.000000006',
+    notes:    'entry.000000007',
+  };
+
+  if (GOOGLE_FORM_ACTION && GOOGLE_FORM_ACTION !== 'YOUR_GOOGLE_FORM_ACTION_URL_HERE') {
+    const formData = new URLSearchParams();
+    formData.append(GOOGLE_FORM_FIELDS.name,     name);
+    formData.append(GOOGLE_FORM_FIELDS.phone,    phone);
+    formData.append(GOOGLE_FORM_FIELDS.address,  address);
+    formData.append(GOOGLE_FORM_FIELDS.product,  _currentProduct);
+    formData.append(GOOGLE_FORM_FIELDS.category, _currentCategory);
+    formData.append(GOOGLE_FORM_FIELDS.price,    _currentPrice);
+    formData.append(GOOGLE_FORM_FIELDS.notes,    notes);
+
+    fetch(GOOGLE_FORM_ACTION, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: formData.toString()
+    }).catch(() => {}); // silent fail — we still redirect to WhatsApp
+  }
+
+  // Show success state
+  document.getElementById('modal-form-wrap').classList.add('hidden');
+  document.getElementById('modal-success').classList.add('show');
+
+  // Build WhatsApp message
+  const waMsg = encodeURIComponent(
+    `*ZARIAH STUDIO — New Order* 🌿\n\n` +
+    `*Product:* ${_currentProduct}\n` +
+    `*Collection:* ${_currentCategory}\n` +
+    `*Price:* ${_currentPrice}\n` +
+    `*Material:* ${_currentMaterial}\n\n` +
+    `*My Details:*\n` +
+    `Name: ${name}\n` +
+    `Phone: ${phone}\n` +
+    `Address: ${address}\n` +
+    (notes ? `Notes: ${notes}\n` : '') +
+    `\nPlease confirm availability and delivery. Thank you! ✨`
+  );
+
+  // Redirect after 2 seconds
+  setTimeout(() => {
+    closeModal();
+    window.open(`https://wa.me/8801642779056?text=${waMsg}`, '_blank');
+  }, 2000);
+}
+
+// ── LAZY LOAD FALLBACK ────────────────────────
+if (!('loading' in HTMLImageElement.prototype)) {
+  const lazyImages = document.querySelectorAll('img[loading="lazy"]');
+  const imgObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const img = e.target;
+        if (img.dataset.src) img.src = img.dataset.src;
+        imgObserver.unobserve(img);
+      }
+    });
+  });
+  lazyImages.forEach(img => imgObserver.observe(img));
+}
+</script>
+
+</body>
+</html>
